@@ -1,0 +1,54 @@
+#contentWrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+}
+
+#formWrapper {
+  flex: 0 0 300px;
+  background-color: #2b2f47;
+  border: 1px solid #444c6e;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(93, 173, 226, 0.1);
+}
+
+#formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#formContainer h3 {
+  margin: 0;
+  margin-bottom: 10px;
+  color: #5dade2;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-list {
+  position: absolute;
+  z-index: 100;
+  width: 100%;
+  max-height: 150px;
+  overflow-y: auto;
+  background-color: #2b2f47;
+  border: 1px solid #444c6e;
+  border-radius: 4px;
+  margin-top: 2px;
+  padding: 0;
+  list-style: none;
+}
+
+.dropdown-item {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background-color: #3a3f58;
+}

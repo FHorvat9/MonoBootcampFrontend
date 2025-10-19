@@ -1,0 +1,35 @@
+.dropdown {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+}
+
+.dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: 160px;
+  overflow-y: auto;
+  background-color: #2b2f47;
+  border: 1px solid #444c6e;
+  border-radius: 4px;
+  margin-top: 4px;
+  z-index: 100;
+}
+
+.dropdown-item {
+  padding: 8px 12px;
+  cursor: pointer;
+  color: #ddd;
+  user-select: none;
+}
+
+.dropdown-item:hover {
+  background-color: #5dade2;
+  color: #1e1e2f;
+}
+
+.owner-search {
+  width: 100%;
+}

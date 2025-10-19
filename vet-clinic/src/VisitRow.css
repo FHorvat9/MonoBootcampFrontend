@@ -1,0 +1,89 @@
+td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #2f334b;
+  vertical-align: middle;
+}
+
+button {
+  margin-right: 8px;
+  background-color: #465070;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+button:hover {
+  background-color: #5a6cb8;
+}
+
+#wrapper {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #232536;
+  border-radius: 8px;
+  color: #ddd;
+  box-shadow: 0 0 15px #3a3f58aa;
+}
+
+#tableContainer {
+  width: 100%;
+}
+
+#tableControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+#tableControls input[type="text"] {
+  flex-grow: 1;
+  max-width: 250px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #2c2f45;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+thead tr {
+  background-color: #3b4270;
+  color: #c5c9e9;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px 15px;
+  border-bottom: 1px solid #404765;
+}
+
+th {
+  user-select: none;
+}
+
+th:hover {
+  background-color: #4a5388;
+}
+
+#paginationWrapper {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+#paginationWrapper button {
+  background-color: #465070;
+  padding: 8px 16px;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+#paginationWrapper button:hover {
+  background-color: #5a6cb8;
+}

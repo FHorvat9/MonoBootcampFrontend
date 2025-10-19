@@ -1,0 +1,20 @@
+
+#contentWrapper {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;}
+
+
+
+
+.visit-details-form {
+  width: 350px;
+  background-color: #2c2f45;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #3a3f58aa;
+  color: #ddd;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
